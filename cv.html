@@ -12,6 +12,8 @@
     body { margin:0; background:var(--paper); color:var(--ink); font:1rem/1.55 var(--sans); }
     .wrap { width:min(52rem,calc(100% - 3rem)); margin-inline:auto; }
     .controls { display:flex; justify-content:space-between; align-items:center; gap:.65rem 1rem; flex-wrap:wrap; padding-block:1rem; border-bottom:1px solid var(--line); }
+    .cv-navigation { justify-content:flex-start; font-size:.9rem; }
+    .cv-navigation a[aria-current] { font-weight:700; }
     a { color:var(--accent); text-underline-offset:.2em; }
     a:focus-visible, button:focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
     button { border:1px solid var(--accent); border-radius:.15rem; background:transparent; color:var(--accent); padding:.45rem .72rem; cursor:pointer; font:inherit; font-size:.91rem; }
@@ -45,6 +47,7 @@
   </style>
 </head>
 <body>
+  <nav class="controls wrap cv-navigation" aria-label="Main navigation"><a href="./">Home</a><a href="./research.html">Research</a><a href="./publications.html">Publications</a><a href="./igem.html">iGEM</a><a href="./community.html">Practice &amp; Service</a><a href="./honors.html">Honors</a><a href="./interests.html">Interests</a><a href="./cv.html" aria-current="page">CV</a></nav>
   <header class="controls wrap">
     <a href="./">← Qingchuan Xu</a>
     <button type="button" onclick="window.print()">Print or save as PDF</button>
@@ -83,7 +86,7 @@
 
     <section aria-labelledby="manuscripts">
       <h2 id="manuscripts">Manuscript</h2>
-      <p><strong>Qingchuan Xu</strong>, Yinhuan Zhou, Yilei Han, Zheng Liu, and Diannan Lu. <a href="./zinc-preprint/">Structure-guided discovery of zinc enzymes and prediction of acetophenone reduction activity</a>. Submitted to bioRxiv on November 26, 2026.</p>
+      <p><strong>Qingchuan Xu</strong>, Yinhuan Zhou, Yilei Han, Zheng Liu, and Diannan Lu. <a href="./zinc-preprint/">Structure-guided discovery of zinc enzymes and prediction of acetophenone reduction activity</a>. bioRxiv preprint, November 27, 2026. <a href="https://doi.org/10.64898/2026.11.25.769289">DOI 10.64898/2026.11.25.769289</a>.</p>
     </section>
 
     <section aria-labelledby="leadership">
