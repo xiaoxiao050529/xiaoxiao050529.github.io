@@ -18,8 +18,10 @@
     a:focus-visible, button:focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
     button { border:1px solid var(--accent); border-radius:.15rem; background:transparent; color:var(--accent); padding:.45rem .72rem; cursor:pointer; font:inherit; font-size:.91rem; }
     button:hover { background:var(--accent); color:white; }
-    h1, h2 { font-family:Georgia,"Times New Roman",serif; font-weight:400; }
+    h1, h2, h3 { font-family:Georgia,"Times New Roman",serif; font-weight:400; }
     h1 { font-size:clamp(2.7rem,7vw,4.7rem); letter-spacing:-.06em; line-height:1.05; margin:2.3rem 0 .4rem; }
+    .cv-entry h3 { font-size:1.12rem; margin:.9rem 0 .2rem; }
+    .cv-copyright { margin-top:1.4rem; }
     h2 { font-size:1.65rem; margin:0 0 .7rem; }
     .sub, .detail, .dates { color:var(--muted); }
     .sub { margin:0; }
@@ -53,83 +55,119 @@
     <button type="button" onclick="window.print()">Print or save as PDF</button>
   </header>
   <main class="wrap">
-    <h1>Qingchuan Xu</h1>
+    <h1>XU QINGCHUAN</h1>
     <p class="sub">Curriculum vitae</p>
-
+    <p class="sub">Email: <a href="mailto:xuqc23@mails.tsinghua.edu.cn">xuqc23@mails.tsinghua.edu.cn</a> &amp; <a href="mailto:qingchuan@uchicago.edu">qingchuan@uchicago.edu</a></p>
+    <p class="sub">Personal Website: <a href="./">https://xiaoxiao050529.github.io/</a></p>
     <section aria-labelledby="education">
       <h2 id="education">Education</h2>
-      <article>
-        <p class="title"><strong>Tanwei College, Tsinghua University</strong><span class="dates">2023–2027 expected</span></p>
-        <p class="detail">Bachelor’s degree in Chemical Biology and Interdisciplinary Engineering. GPA 4.0/4.0. College-wide major ranking 1/130.</p>
-      </article>
-    </section>
-
-    <section aria-labelledby="research">
-      <h2 id="research">Research</h2>
-      <article>
-        <p class="title"><strong>University of Chicago · Visiting research student</strong><span class="dates">2026</span></p>
-        <p class="detail">Professor Chuan He’s laboratory. Research interests included RNA modifications and mechanisms of translation.</p>
-      </article>
-      <article>
-        <p class="title"><strong>Tsinghua University · Student principal investigator</strong><span class="dates">2025–present</span></p>
-        <p class="detail">Led an NSFC-funded project on structure-guided discovery of zinc enzymes for non-native ketone reduction. Combined protein mining, machine learning, and experimental activity assays.</p>
-      </article>
-      <article>
-        <p class="title"><strong>Rational design of covalent organic frameworks</strong><span class="dates">2025</span></p>
-        <p class="detail">Developed an AI-assisted IUPAC-to-SMILES workflow for downstream molecular structure and NMR spectrum prediction.</p>
-      </article>
-      <article>
-        <p class="title"><strong>Regional energy-transition pathways</strong><span class="dates">2024–2025</span></p>
-        <p class="detail">Analyzed technical performance and costs of low-carbon retrofits for coal power plants.</p>
-      </article>
-    </section>
-
-    <section aria-labelledby="manuscripts">
-      <h2 id="manuscripts">Manuscript</h2>
-      <p><strong>Qingchuan Xu</strong>, Yinhuan Zhou, Yilei Han, Zheng Liu, and Diannan Lu. <a href="./zinc-preprint/">Structure-guided discovery of zinc enzymes and prediction of acetophenone reduction activity</a>. bioRxiv preprint, November 27, 2026. <a href="https://doi.org/10.64898/2026.11.25.769289">DOI 10.64898/2026.11.25.769289</a>.</p>
-    </section>
-
-    <section aria-labelledby="leadership">
-      <h2 id="leadership">Synthetic biology and leadership</h2>
-      <article>
-        <p class="title"><strong>iGEM Tsinghua-T · Advisor</strong><span class="dates">2026</span></p>
-        <p class="detail">Advised <a href="https://2026.igem.wiki/tsinghua-t/">GALATEA</a> on research planning and experimental design. Team honors included Gold, Best Sustainable Development Impact, and two additional nominations.</p>
-      </article>
-      <article>
-        <p class="title"><strong>iGEM Tsinghua-M · Vice Captain and Human Practices Lead</strong><span class="dates">2025</span></p>
-        <p class="detail">Co-led the Gold Medal project <a href="https://2025.igem.wiki/tsinghua-m/">SMART Yeast</a>. Coordinated wet lab, dry lab, and human practices activities and led 14+ education and stakeholder-engagement events.</p>
-      </article>
-      <article>
-        <p class="title"><strong>Tsinghua Synthetic Biology Student Interest Group · Founder and Chair</strong><span class="dates">2025–present</span></p>
-        <p class="detail">Organized seminars, international dialogues, and interdisciplinary research activities.</p>
-      </article>
-      <article>
-        <p class="title"><strong>Inaugural Tsinghua Synthetic Biology Innovation Competition · Founder and Executive Lead</strong><span class="dates">2026</span></p>
-        <p class="detail">Led the competition, which drew 44 teams from universities nationwide.</p>
-      </article>
-      <article>
-        <p class="title"><strong>Tsinghua–Nike Sustainable Development Program · Scholar</strong><span class="dates">2025–2026</span></p>
-      </article>
-    </section>
-
-    <section aria-labelledby="awards">
-      <h2 id="awards">Honors and research funding</h2>
+      <p>Tanwei College, Tsinghua University GPA 4.0/4.0 Aug 2023 – Jul 2027</p>
+      <p>Bachelor’s Degree Chemical Biology + Crossing Engineering (Smart Chemical Engineering)</p>
       <ul>
-        <li>Tsinghua University Comprehensive Excellence Scholarship (2024, 2025, 2026).</li>
-        <li>Tsinghua University Academic Excellence Scholarship (2024).</li>
-        <li>Tsinghua University Top Open Program, Outstanding Participant, first in Tanwei College (2026).</li>
-        <li>Tsinghua University Xuetui Program, Category A project and Outstanding Midterm Evaluation (2026).</li>
-        <li>Selected for the Sky Program Research Support Scheme and Tsinghua University Disruptive Talent Development Program (2026).</li>
-        <li>Principal student investigator, National Undergraduate Innovation and Entrepreneurship Training Program (2026).</li>
-        <li>National “Internet+ Chemical Reaction Engineering” Course Model Design Competition, Third Prize (2026).</li>
-        <li>National University Physics Competition, Non-Physics Group A, Second Prize (2024).</li>
-      </ul>
+      <li>Major Ranking: 1/130 (college-wide)</li>
+      <li>Relevant Coursework: Machine Learning, Introduction to Deep Learning, Data Structures and Algorithms, Probability and Statistics, Biochemistry, Fundamentals of Engineering Biology, Organic Chemistry, Physical Chemistry, Analytical Chemistry, Thermodynamics and Kinetics, Fundamentals of Chemical Engineering, Transport Processes, Chemical Reaction Engineering.</li>
+    </ul>
     </section>
-
-    <section aria-labelledby="interests">
-      <h2 id="interests">Beyond research</h2>
-      <p>I play the oboe and have performed with orchestras.</p>
+    <section aria-labelledby="publications">
+      <h2 id="publications">Publications</h2>
+      <article>
+        <p>Qingchuan Xu, Yinhuan Zhou, Yilei Han, Zheng Liu, and Diannan Lu. <a href="./publications.html#zinc-preprint">Structure-guided discovery of zinc enzymes and prediction of acetophenone reduction activity</a>. bioRxiv preprint. DOI: <a href="https://doi.org/10.64898/2026.11.25.769289">https://doi.org/10.64898/2026.11.25.769289</a>. Submission to Communications Biology prepared.</p>
+        <p>Abstract submitted to the 2027 ASBMB Annual Meeting.</p>
+      </article>
     </section>
+    <section aria-labelledby="research">
+      <h2 id="research">Research &amp; Innovation</h2>
+    <article class="cv-entry" id="rna">
+      <h3>RNA Modifications and Mechanisms of Translation | Independent Researcher July 2026 – Sep 2026</h3>
+      <p>Advisors: Dr. Filip Boskovic; Dr. Yanming Chen; Prof. Chuan He, University of Chicago</p>
+      <p>Top Open Exchange Program: Outstanding Participant (1st in Tanwei College, highest funding award in Tsinghua University).</p>
+      <ul>
+      <li>Purpose: Address limitations in current mRNA vaccine and therapeutic platforms by exploring alternative nucleotide modifications, evaluating whether N4-methylcytidine (m4C) improves translational efficiency.</li>
+      <li>Methods: Generated GFP IVT mRNAs incorporating diverse modified nucleotides and built an experimental workflow combining transfection, flow cytometry, RT–qPCR, and Western blotting to quantify RNA abundance and protein expression.</li>
+      <li>Mechanistic Study: In a separate collaborative project with Dr. Filip Boskovic, investigated fundamental mechanisms of mRNA translation, examining how RNA–ribosome interactions regulate translation.</li>
+      <li>Significance: Connected RNA chemical modifications with ribosome-level mechanisms to clarify how RNA chemistry and ribosome interactions jointly govern protein output, informing the design of next-generation synthetic mRNAs.</li>
+    </ul>
+    </article>
+    <article class="cv-entry" id="zinc">
+      <h3>Structure-Guided Discovery of Zinc Enzymes and Prediction of Acetophenone Reduction Activity | Principal Investigator</h3>
+      <p>National Natural Science Foundation of China (NSFC) July 2025 – Present</p>
+      <p>Advisors: Dr. Yilei Han; Yinhuan Zhou; Prof.Zheng Liu; Prof. Diannan Lu, Tsinghua University</p>
+      <ul>
+      <li>Achievement: Independently conceived and executed an original student-led research project, securing RMB 100,000 in competitive funding as principal investigator.</li>
+      <li>Purpose: Artificial metalloenzyme discovery is limited by the small number of known protein scaffolds and the scarcity of measured activity data for specific non-native reactions. We used asymmetric acetophenone reduction as a model reaction to discover new enzyme scaffolds and identify structural features associated with catalytic activity.</li>
+      <li>Methods: Developed a workflow combining Zn–His₃-guided structural mining and clustering, protein purification followed by GC-based assays of catalytic activity, and machine learning using random forest and logistic regression.</li>
+      <li>Results: We identified 7 active enzymes among 24 candidates, including 6 with previously unreported activity. With an expanded training set, our random forest model achieved 75% recall, supporting the feasibility of using active learning to guide the next round of candidate selection. Feature ablation highlighted several useful predictors of activity, including local hydrophobicity.</li>
+    </ul>
+    </article>
+    <article class="cv-entry" id="igem-2025">
+      <h3>2025 International Genetically Engineered Machine Competition (iGEM) | Vice Captain, Human Practices Lead</h3>
+      <p>Paris, France Global Gold Medal Mar 2025 – Nov 2025</p>
+      <p>Advisors: Haocheng Zhang; Fanze Meng; Prof. Chun Li, Tsinghua University</p>
+      <ul>
+      <li>Project: Conceived and co-led the project “Stress-Resistant Yeast Cell Factory Design Based on Pulse Sensing”, engineering a dynamic stress-response circuit in yeast across heat, hyperosmotic, and oxidative conditions.</li>
+      <li>Methods: Designed a tripartite genetic oscillator integrating stress-responsive promoters, resistance genes, fluorescent reporters, and protein degradation tags; paired experimental screening with stochastic and deterministic modeling to characterize and optimize circuit dynamics.</li>
+      <li>Leadership &amp; Contribution: Served as Vice Captain, coordinating the Wet Lab, Dry Lab, and Human Practices teams while executing wet-lab circuit construction and validation, including PCR amplification, gel extraction, transformation, yeast culture, and microplate reader assays; led 14+ education and stakeholder-engagement events reaching 12,000+ people.</li>
+    </ul>
+    </article>
+    <article class="cv-entry" id="igem-2026">
+      <h3>2026 International Genetically Engineered Machine Competition (iGEM) | Advisor</h3>
+      <p>Primary PI: Prof. Chun Li, Tsinghua University Mar 2026 – Oct 2026</p>
+      <p>Team awards: Gold Medal, Best Sustainable Development Impact Award, and two nominations</p>
+      <ul>
+      <li>Project: Advised “Glabridin Synthesis through Integrated Enzyme Organization”, helping define the research topic and develop an LLPS-based platform for spatiotemporal regulation of glabridin biosynthesis.</li>
+      <li>Research Guidance: Mentored students in background research and experimental design across both wet- and dry-lab modules; trained team members in fundamental molecular biology techniques and guided experimental troubleshooting and implementation.</li>
+      <li>Leadership &amp; Coordination: Coordinated interdisciplinary efforts across Wet Lab, Dry Lab, and Human Practices; led sponsorship outreach and external communications, and coached the team on project storytelling, presentation design, and competition defense.</li>
+    </ul>
+    </article>
+    <article class="cv-entry" id="cof">
+      <h3>AGI Basic Training for Rational Design of Covalent Organic Frameworks (COFs) Apr 2025 – Oct 2025</h3>
+      <p>Advisors: Dr. Rui Wang; Prof. Diannan Lu, Tsinghua University</p>
+      <ul>
+      <li>Contribution: Developed an AI-assisted workflow integrating large language models and small models to automate IUPAC-to-SMILES conversion for downstream molecular structure and NMR spectrum prediction.</li>
+    </ul>
+    </article>
+    <article class="cv-entry" id="energy">
+      <h3>Regional Energy Transition Pathways for Carbon Neutrality and Clean Air Synergy Jun 2024 – Feb 2025</h3>
+      <p>Advisors: Yanning Zhang; Prof. Shuxiao Wang, Tsinghua University</p>
+      <ul>
+      <li>Contribution: Analyzed the technical parameters and economic costs of low-carbon retrofitting for coal-fired power plants, contributing to regional energy-transition pathway assessment; the project received an A-grade final evaluation.</li>
+    </ul>
+    </article>
+    </section>
+    <section aria-labelledby="social-work">
+      <h2 id="social-work">International Perspective &amp; Social Work</h2>
+      <ul>
+      <li>1st Tsinghua University Synthetic Biology Innovation Competition | Founder &amp; Executive Lead May 2026 Founded and led Tsinghua University’s inaugural synthetic biology innovation competition, securing RMB 50,000 in funding, attracting 44 teams from universities nationwide, and drawing more than 2,000 views.</li>
+      <li>Tsinghua Synthetic Biology Student Interest Group | Founder &amp; Chair Oct 2025 – Present Founded a university-wide synthetic biology student community and organized academic seminars, international dialogues on synthetic biology ethics, interdisciplinary research activities, and two field studies in China.</li>
+      <li>Tsinghua–Nike Sustainable Development Program | Scholar Sep 2024 – Jun 2026 Selected from 200+ candidates for a two-year sustainability leadership program; received full funding for a U.S. study program and visited Nike’s “Move to Zero” initiative, University of Washington in Seattle, Harvard University, and MIT.</li>
+      <li>“Serbia Exploration” Practice Team | Team Member Jul 2024</li>
+    </ul>
+    </section>
+    <section aria-labelledby="honors">
+      <h2 id="honors">Honors &amp; Awards</h2>
+      <ul>
+      <li>Tsinghua University Comprehensive Excellence Scholarship (Maximum Award: RMB 17,000) Oct 2024 &amp; 2025 &amp; 2026</li>
+      <li>Tsinghua University Merit Student Award Jun 2026</li>
+      <li>Tsinghua University Special Scholarship Candidate (up to 10 undergraduate recipients university-wide each year) Sep 2026</li>
+      <li>Selected for the Sky Program Research Support Scheme (RMB 200,000 in team funding from Dreame Technology) Jan 2026</li>
+      <li>Tsinghua University Undergraduate Academic Research Advancement Program, Category A Project RMB 40,000 in research funding | Outstanding Midterm Evaluation Apr 2026</li>
+      <li>Selected for the Tsinghua University Disruptive Talent Development Program (RMB 20,000 in research funding) Jun 2026</li>
+      <li>National Undergraduate Innovation and Entrepreneurship Training Program (Individual National-Level Project; RMB 10,000 in research funding; Principal Student Investigator) Jan 2026</li>
+      <li>Tanwei College “Zhishen Qinglv” Social Practice Program – Shenzhen Field Study, Gold Award (Team Captain) Mar 2025</li>
+      <li>40th National University Physics Competition (Non-Physics Group A), Second Prize Dec 2024</li>
+      <li>National “Internet+ Chemical Reaction Engineering” Course Model Design Competition, Third Prize Aug 2026</li>
+      <li>Tsinghua University Academic Excellence Scholarship Oct 2024</li>
+    </ul>
+    </section>
+    <section aria-labelledby="skills">
+      <h2 id="skills">Skills &amp; Interests</h2>
+      <ul>
+      <li>Wet-Lab Skills: KARR-seq, RNA library preparation, mammalian cell transfection, Western blotting, flow cytometry, in vitro transcription (IVT), RNA isolation, Gibson assembly, bacterial transformation, PCR, gel extraction, and cell culture.</li>
+      <li>Computational Skills: Python programming, sequencing data analysis, machine learning and deep learning model development, and protein structure analysis using PyMOL, AlphaFold, DiffDock, and related structural bioinformatics tools.</li>
+      <li>Interests: Oboist with orchestral performance experience; avid traveler interested in cross-cultural communication.</li>
+    </ul>
+    </section>
+    <p class="detail cv-copyright">© 2026, XU QINGCHUAN</p>
   </main>
 </body>
 </html>
