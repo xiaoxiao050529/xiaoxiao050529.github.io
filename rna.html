@@ -7,6 +7,86 @@
   <meta name="theme-color" content="#f5f5ef">
   <title>Chuan He Lab summer research | Qingchuan Xu</title>
   <link href="./site.css" rel="stylesheet">
+  <style>
+    .rna-report { max-width:66rem; padding-bottom:clamp(3rem,7vw,5rem); }
+    .rna-back { display:inline-block; margin:1.35rem 0 .95rem; font-size:.95rem; font-weight:600; }
+    .rna-masthead {
+      background:#e8efe9;
+      border:1px solid #d5e2d8;
+      border-radius:.65rem;
+      padding:clamp(1.4rem,5.4vw,3.7rem);
+    }
+    .rna-kicker { color:var(--accent); font-size:.95rem; font-weight:700; }
+    .rna-masthead h1 {
+      max-width:27ch;
+      margin:.75rem 0 1.15rem;
+      color:var(--ink);
+      font:400 clamp(2rem,5.1vw,4.1rem)/1.08 var(--serif);
+      letter-spacing:-.044em;
+      text-wrap:balance;
+    }
+    .rna-byline {
+      display:flex;
+      flex-wrap:wrap;
+      gap:.3rem 1.1rem;
+      color:var(--muted);
+      font-size:1rem;
+    }
+    .rna-byline strong { color:var(--ink); }
+    .rna-layout {
+      display:grid;
+      grid-template-columns:minmax(0,1fr) minmax(13.5rem,17rem);
+      align-items:start;
+      gap:clamp(2rem,6vw,4.25rem);
+      margin-top:clamp(1.85rem,4vw,3.25rem);
+    }
+    .rna-report h2 { margin:0 0 .9rem; font-size:1.6rem; letter-spacing:-.022em; }
+    .rna-copy { max-width:70ch; }
+    .rna-copy section p { color:var(--ink); font-size:1.04rem; line-height:1.75; }
+    .rna-copy p + p { margin-top:1em; }
+    .rna-keyword-block { margin-top:1.9rem; padding-top:1.25rem; border-top:1px solid var(--line); }
+    .rna-keywords { display:flex; flex-wrap:wrap; gap:.45rem .55rem; padding:0; margin:0; list-style:none; }
+    .rna-keywords li {
+      padding:.26rem .62rem;
+      border:1px solid var(--line);
+      border-radius:.27rem;
+      color:var(--muted);
+      font-size:.9rem;
+      line-height:1.45;
+    }
+    .rna-sidebar { display:grid; gap:1.1rem; }
+    .rna-side {
+      border:1px solid var(--line);
+      border-radius:.42rem;
+      background:#fffefa;
+      padding:1.15rem 1.2rem;
+    }
+    .rna-side h2 { margin-bottom:.62rem; font-size:1.24rem; }
+    .rna-side p,.rna-advisors { color:var(--muted); font-size:.94rem; line-height:1.58; }
+    .rna-advisors { list-style:none; padding:0; margin:0; }
+    .rna-advisors li + li { margin-top:.36rem; }
+    .rna-pdf-links { display:flex; flex-wrap:wrap; gap:.55rem .75rem; align-items:center; margin-top:.7rem; }
+    .rna-pdf-button {
+      display:inline-flex;
+      align-items:center;
+      min-height:2.5rem;
+      padding:.42rem .72rem;
+      border-radius:.24rem;
+      color:white;
+      background:var(--accent);
+      font-weight:650;
+      text-decoration:none;
+    }
+    .rna-pdf-button:hover { color:white; background:var(--ink); }
+    @media(max-width:48rem) {
+      .rna-layout { grid-template-columns:minmax(0,1fr); gap:1.75rem; }
+      .rna-sidebar { grid-template-columns:repeat(2,minmax(0,1fr)); }
+    }
+    @media(max-width:32rem) {
+      .rna-sidebar { grid-template-columns:minmax(0,1fr); }
+      .rna-masthead h1 { text-wrap:wrap; }
+    }
+  </style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -14,28 +94,48 @@
     <a class="brand" href="./">Qingchuan Xu</a>
     <nav aria-label="Main navigation"><a href="./">Home</a><a href="./research.html">Research</a><a href="./publications.html">Publications</a><a href="./igem.html">iGEM</a><a href="./community.html">Practice &amp; Service</a><a href="./honors.html">Honors</a><a href="./interests.html">Interests</a><a href="./cv.html">CV</a></nav>
   </div></header>
-  <main id="main" class="wrap">
-    <header class="subhead">
-      <p class="meta">Chuan He Lab · July–September 2026</p>
-      <h1>Summer Research Report</h1>
-    </header>
-    <article class="entry no-photo article-copy" aria-labelledby="working-paper-title">
-      <h2 id="working-paper-title">Incorporation of N⁴-Methylcytidine into Exogenous mRNA Reduces Reporter Protein Output in A549 Cells</h2>
-      <p><strong>Qingchuan Xu</strong></p>
-      <p>Advisors: Dr. Filip Boskovic, Dr. Yanming Chen, and Prof. Chuan He.</p>
-      <section aria-labelledby="working-abstract">
-        <h3 id="working-abstract">Abstract</h3>
-        <p>After entering cells, vaccine mRNA can be recognized by the innate immune system and degraded, limiting protein output. A small number of nucleoside modifications have been used to address this problem, but the effects of many candidate modifications on intracellular protein output from exogenous mRNA remain untested. N⁴-Methylcytidine (m⁴C) shares the cytidine scaffold and N⁴ substitution site with N⁴-acetylcytidine (ac⁴C), which has been reported to increase protein output. We compared unmodified GFP mRNA (GFP) with three modified variants: GFP-m¹Ψ (N¹-methylpseudouridine), GFP-ac⁴C, and GFP-m⁴C, using the same reporter sequence in A549 cells. In both transfection experiments, GFP-m⁴C yielded less intracellular GFP than GFP, whereas GFP-m¹Ψ and GFP-ac⁴C increased GFP output. Some innate immune and stress markers were higher in the GFP-m⁴C group than in the GFP-m¹Ψ and GFP-ac⁴C groups and may be associated with its lower protein output. Overall, more cell loss was observed after transfection with unmodified mRNA than after transfection with modified mRNA.</p>
-      </section>
-      <section aria-labelledby="working-keywords">
-        <h3 id="working-keywords">Keywords</h3>
-        <p>messenger RNA (mRNA) · nucleoside modification · N⁴-methylcytidine (m⁴C) · intracellular protein expression · innate immune response</p>
-      </section>
-      <section id="working-paper-pdf" aria-labelledby="working-pdf-heading">
-        <h3 id="working-pdf-heading">Working paper PDF</h3>
-        <p>The revised report will be added here.</p>
-      </section>
-      <p class="links"><a href="./research.html#rna">Back to research</a></p>
+  <main id="main" class="wrap rna-report">
+    <a class="rna-back" href="./research.html#rna">Back to research</a>
+    <article aria-labelledby="working-paper-title">
+      <header class="rna-masthead">
+        <p class="rna-kicker">Summer Research Report · Chuan He Lab</p>
+        <h1 id="working-paper-title">Incorporation of N⁴-Methylcytidine into Exogenous mRNA Reduces Reporter Protein Output in A549 Cells</h1>
+        <div class="rna-byline"><strong>Qingchuan Xu</strong><span>University of Chicago</span><span>July–September 2026</span></div>
+      </header>
+      <div class="rna-layout">
+        <div class="rna-copy">
+          <section aria-labelledby="working-abstract">
+            <h2 id="working-abstract">Abstract</h2>
+            <p>After entering cells, vaccine mRNA can be recognized by the innate immune system and degraded, limiting protein output. A small number of nucleoside modifications have been used to address this problem, but the effects of many candidate modifications on intracellular protein output from exogenous mRNA remain untested. N⁴-Methylcytidine (m⁴C) shares the cytidine scaffold and N⁴ substitution site with N⁴-acetylcytidine (ac⁴C), which has been reported to increase protein output.</p>
+            <p>We compared unmodified GFP mRNA (GFP) with three modified variants: GFP-m¹Ψ (N¹-methylpseudouridine), GFP-ac⁴C, and GFP-m⁴C, using the same reporter sequence in A549 cells. In both transfection experiments, GFP-m⁴C yielded less intracellular GFP than GFP, whereas GFP-m¹Ψ and GFP-ac⁴C increased GFP output.</p>
+            <p>Some innate immune and stress markers were higher in the GFP-m⁴C group than in the GFP-m¹Ψ and GFP-ac⁴C groups and may be associated with its lower protein output. Overall, more cell loss was observed after transfection with unmodified mRNA than after transfection with modified mRNA.</p>
+          </section>
+          <section class="rna-keyword-block" aria-labelledby="working-keywords">
+            <h2 id="working-keywords">Keywords</h2>
+            <ul class="rna-keywords">
+              <li>messenger RNA (mRNA)</li>
+              <li>nucleoside modification</li>
+              <li>N⁴-methylcytidine (m⁴C)</li>
+              <li>intracellular protein expression</li>
+              <li>innate immune response</li>
+            </ul>
+          </section>
+        </div>
+        <aside class="rna-sidebar" aria-label="Report details">
+          <section class="rna-side" aria-labelledby="rna-advisors">
+            <h2 id="rna-advisors">Advisors</h2>
+            <ul class="rna-advisors">
+              <li>Dr. Filip Boskovic</li>
+              <li>Dr. Yanming Chen</li>
+              <li>Prof. Chuan He</li>
+            </ul>
+          </section>
+          <section class="rna-side" id="working-paper-pdf" aria-labelledby="working-pdf-heading">
+            <h2 id="working-pdf-heading">Research Report PDF</h2>
+            <p>The full report is awaiting upload.</p>
+          </section>
+        </aside>
+      </div>
     </article>
   </main>
   <footer class="site-footer wrap"><span>Qingchuan Xu</span><a href="./">Home</a></footer>
