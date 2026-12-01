@@ -94,3 +94,40 @@ figcaption { color:var(--muted); font-size:.82rem; line-height:1.45; margin-top:
 @media (max-width:42rem) {
   .home-work,.advisors-grid { grid-template-columns:minmax(0,1fr); }
 }
+
+/* Give prose a common right edge while letting labels and links flow naturally. */
+main p:not([class]),
+main p.lead,
+main p.home-bio,
+main figure figcaption {
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: auto;
+}
+
+/* Publication and research copy uses the full width of its section. */
+main .article-copy,
+main .publication-article > section,
+main .article-copy p:not(.meta, .links),
+main :is(#rna, #zinc-enzymes, #cof, #energy) p:not(.meta, .links) {
+  max-width: none;
+}
+
+main .publication-feature {
+  grid-template-columns: minmax(0, 1fr) minmax(14rem, .54fr);
+}
+
+main .publication-feature h2,
+main .publication-figure figcaption {
+  max-width: none;
+}
+
+main .publication-figure img {
+  max-height: 22rem;
+  object-fit: contain;
+}
+
+@media (max-width: 46rem) {
+  main .publication-feature { grid-template-columns: minmax(0, 1fr); }
+}
+
