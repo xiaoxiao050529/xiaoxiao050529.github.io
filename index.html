@@ -14,15 +14,15 @@
       grid-template-columns: minmax(0, 1fr) minmax(15rem, .53fr);
       align-items: center;
       gap: clamp(2rem, 5.5vw, 5rem);
-      margin-block: clamp(1.5rem, 4vw, 3rem) clamp(2.5rem, 6vw, 4.75rem);
-      padding: clamp(1.5rem, 4.6vw, 3.6rem);
+      margin-block: clamp(1.15rem, 3vw, 2.1rem) clamp(2.5rem, 6vw, 4.75rem);
+      padding: clamp(1.35rem, 3.4vw, 2.55rem) clamp(1.45rem, 4.4vw, 3.45rem);
       border: 1px solid var(--profile-line);
       border-radius: .5rem;
       background: linear-gradient(117deg, #f9fbf3, #e9f0e5 72%, #dfeae1);
     }
 
     .home-intro h1 {
-      font-size: clamp(2.65rem, 6.25vw, 5.7rem);
+      font-size: clamp(2.65rem, 5.8vw, 5.2rem);
       letter-spacing: -.062em;
       text-wrap: balance;
     }
@@ -37,20 +37,21 @@
       display: block;
       width: 3rem;
       height: 2px;
-      margin-top: 1.1rem;
+      margin-top: .8rem;
       background: var(--accent);
       transform-origin: left;
     }
 
     .home-bio {
       max-width: 35rem;
-      margin-block: 1.1rem 1.25rem;
+      margin-top: 1.15rem;
       color: var(--muted);
       font-size: clamp(1rem, 1.55vw, 1.13rem);
     }
 
     .profile-facts {
       width: 100%;
+      margin-top: 1.05rem;
       table-layout: fixed;
       border-collapse: collapse;
       background: rgba(255, 254, 250, .62);
@@ -60,7 +61,7 @@
 
     .profile-facts th,
     .profile-facts td {
-      padding: .63rem .85rem;
+      padding: .54rem .85rem;
       border: 1px solid var(--profile-line);
       vertical-align: top;
     }
@@ -253,7 +254,6 @@
     <section class="home-intro" aria-labelledby="name">
       <div>
         <h1 id="name">Qingchuan Xu <span lang="zh-CN" class="name-zh">许晴川</span></h1>
-        <p class="home-bio">I combine biochemical experiments and computational modeling to study RNA translation and discover new functions of enzymes.</p>
         <table class="profile-facts" aria-label="Academic profile">
           <tbody>
             <tr>
@@ -274,6 +274,7 @@
             </tr>
           </tbody>
         </table>
+        <p class="home-bio">I combine biochemical experiments and computational modeling to study RNA translation and discover new functions of enzymes.</p>
         <a class="button" href="./cv.html">View my CV</a>
       </div>
       <figure class="home-portrait">
