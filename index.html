@@ -8,45 +8,305 @@
   <title>Home | Qingchuan Xu</title>
   <link href="./site.css" rel="stylesheet">
   <style>
-    @media (min-width:45.01rem) { .directory { grid-template-columns:repeat(3,minmax(0,1fr)); } }
+    .home-intro {
+      --profile-line: #c3d1c5;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(15rem, .53fr);
+      align-items: center;
+      gap: clamp(2rem, 5.5vw, 5rem);
+      margin-block: clamp(1.5rem, 4vw, 3rem) clamp(2.5rem, 6vw, 4.75rem);
+      padding: clamp(1.5rem, 4.6vw, 3.6rem);
+      border: 1px solid var(--profile-line);
+      border-radius: .5rem;
+      background: linear-gradient(117deg, #f9fbf3, #e9f0e5 72%, #dfeae1);
+    }
+
+    .home-intro h1 {
+      font-size: clamp(2.65rem, 6.25vw, 5.7rem);
+      letter-spacing: -.062em;
+      text-wrap: balance;
+    }
+
+    .home-intro .name-zh {
+      margin-top: .38rem;
+      color: var(--accent);
+    }
+
+    .home-intro h1::after {
+      content: "";
+      display: block;
+      width: 3rem;
+      height: 2px;
+      margin-top: 1.1rem;
+      background: var(--accent);
+      transform-origin: left;
+    }
+
+    .home-bio {
+      max-width: 35rem;
+      margin-block: 1.1rem 1.25rem;
+      color: var(--muted);
+      font-size: clamp(1rem, 1.55vw, 1.13rem);
+    }
+
+    .profile-facts {
+      width: 100%;
+      table-layout: fixed;
+      border-collapse: collapse;
+      background: rgba(255, 254, 250, .62);
+      font-size: .95rem;
+      line-height: 1.45;
+    }
+
+    .profile-facts th,
+    .profile-facts td {
+      padding: .63rem .85rem;
+      border: 1px solid var(--profile-line);
+      vertical-align: top;
+    }
+
+    .profile-facts th {
+      width: 8.4rem;
+      background: #e8efe5;
+      color: #324f45;
+      font-weight: 650;
+      text-align: left;
+    }
+
+    .profile-facts td {
+      overflow-wrap: anywhere;
+    }
+
+    .profile-detail {
+      display: block;
+      margin-top: .12rem;
+      color: var(--muted);
+    }
+
+    .home-intro .button {
+      margin-top: 1.15rem;
+    }
+
+    .home-portrait {
+      width: min(100%, 19rem);
+      justify-self: center;
+    }
+
+    .home-portrait-frame {
+      position: relative;
+      overflow: hidden;
+      aspect-ratio: 4 / 5;
+      border: 1px solid #b6c8b9;
+      border-radius: .38rem .38rem 2.25rem .38rem;
+      background: linear-gradient(155deg, #e9f0e5, #c2d5c9);
+      box-shadow: .55rem .55rem 0 #c9d9cd;
+    }
+
+    .home-portrait-frame img {
+      height: 100%;
+      object-fit: cover;
+      object-position: center 44%;
+    }
+
+    .home-portrait figcaption {
+      margin-top: 1rem;
+    }
+
+    .home-section {
+      border-top: 1px solid var(--line);
+      padding-block: clamp(1.65rem, 4vw, 2.8rem);
+    }
+
+    .home-section h2 {
+      font-size: clamp(2.3rem, 4.5vw, 3.45rem);
+      letter-spacing: -.047em;
+    }
+
+    .home-entry {
+      max-width: 49rem;
+      margin-top: 1.25rem;
+    }
+
+    .home-entry h3 {
+      margin-block: .38rem .65rem;
+      font-size: clamp(1.45rem, 2.5vw, 1.92rem);
+      line-height: 1.22;
+      text-wrap: pretty;
+    }
+
+    .home-section h2 a,
+    .home-entry h3 a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+
+    .home-section h2 a:hover,
+    .home-entry h3 a:hover {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+
+    .home-entry > p:not(.meta) {
+      max-width: 64ch;
+      color: var(--muted);
+    }
+
+    .home-entry-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .3rem 1.2rem;
+      margin-top: .75rem;
+      font-size: .94rem;
+      font-weight: 600;
+    }
+
+    @media (max-width: 47rem) {
+      .home-intro {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .home-portrait {
+        width: min(72%, 15rem);
+        justify-self: start;
+      }
+    }
+
+    @media (max-width: 34rem) {
+      .profile-facts th {
+        width: 32%;
+      }
+
+      .profile-facts th,
+      .profile-facts td {
+        padding-inline: .56rem;
+      }
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .home-intro h1 {
+        animation: home-rise .58s ease-out both;
+      }
+
+      .home-intro h1::after {
+        animation: home-rule .72s .08s ease-out both;
+      }
+
+      .home-bio,
+      .profile-facts {
+        animation: home-rise .6s .14s ease-out both;
+      }
+
+      .home-portrait-frame img {
+        animation: home-portrait-reveal .95s cubic-bezier(.25, .72, .28, 1) both;
+      }
+
+      .home-portrait-frame::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(to bottom, transparent calc(100% - 2rem), #def7e38c calc(100% - 2px), #f7fff6);
+        pointer-events: none;
+        animation: home-portrait-sweep .95s cubic-bezier(.25, .72, .28, 1) both;
+      }
+    }
+
+    @keyframes home-rise {
+      from { opacity: .45; transform: translateY(.45rem); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes home-rule {
+      from { transform: scaleX(.06); }
+      to { transform: scaleX(1); }
+    }
+
+    @keyframes home-portrait-reveal {
+      from { clip-path: inset(0 0 100%); }
+      to { clip-path: inset(0); }
+    }
+
+    @keyframes home-portrait-sweep {
+      0% { opacity: 0; transform: translateY(-100%); }
+      12%, 76% { opacity: 1; }
+      100% { opacity: 0; transform: translateY(0); }
+    }
   </style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="site-header"><div class="wrap">
-    <a class="brand" href="./" aria-current="page">Qingchuan Xu</a>
-    <nav aria-label="Main navigation"><a href="./" aria-current="page">Home</a><a href="./research.html">Research</a><a href="./publications.html">Publications</a><a href="./igem.html">iGEM</a><a href="./community.html">Practice &amp; Service</a><a href="./honors.html">Honors</a><a href="./interests.html">Interests</a><a href="./cv.html">CV</a></nav>
-  </div></header>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="./" aria-current="page">Qingchuan Xu</a>
+      <nav aria-label="Main navigation">
+        <a href="./" aria-current="page">Home</a>
+        <a href="./research.html">Research</a>
+        <a href="./publications.html">Publications</a>
+        <a href="./igem.html">iGEM</a>
+        <a href="./community.html">Practice &amp; Service</a>
+        <a href="./honors.html">Honors</a>
+        <a href="./interests.html">Interests</a>
+        <a href="./cv.html">CV</a>
+      </nav>
+    </div>
+  </header>
   <main id="main" class="wrap">
-    <section class="hero" aria-labelledby="name">
+    <section class="home-intro" aria-labelledby="name">
       <div>
-        <p class="affiliation">Tanwei College · Tsinghua University</p>
         <h1 id="name">Qingchuan Xu <span lang="zh-CN" class="name-zh">许晴川</span></h1>
-        <p class="bio-facts">Born in 2005 · Age 21 in 2026</p>
-        <p class="lead">I study Chemical Biology and Interdisciplinary Engineering, with a focus on smart chemical engineering. My research combines biochemical experiments and computational modeling to study RNA translation and discover new functions of enzymes.</p>
+        <p class="home-bio">I combine biochemical experiments and computational modeling to study RNA translation and discover new functions of enzymes.</p>
+        <table class="profile-facts" aria-label="Academic profile">
+          <tbody>
+            <tr>
+              <th scope="row">University</th>
+              <td><strong>Tsinghua University</strong><span class="profile-detail">Tanwei College · Undergraduate</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Fields of study</th>
+              <td>Chemical Biology<br>Interdisciplinary Engineering (Smart Chemical Engineering)</td>
+            </tr>
+            <tr>
+              <th scope="row">Email</th>
+              <td><a href="mailto:xuqc23@mails.tsinghua.edu.cn">xuqc23@mails.tsinghua.edu.cn</a></td>
+            </tr>
+            <tr>
+              <th scope="row">Born</th>
+              <td>2005 · Age 21 in 2026</td>
+            </tr>
+          </tbody>
+        </table>
         <a class="button" href="./cv.html">View my CV</a>
       </div>
-      <figure class="portrait">
-        <img src="https://static.igem.wiki/teams/5805/imgs/team/xuqingchuan.webp" alt="Qingchuan Xu" width="320" height="400" fetchpriority="high">
+      <figure class="home-portrait">
+        <div class="home-portrait-frame">
+          <img src="https://static.igem.wiki/teams/5805/imgs/team/xuqingchuan.webp" alt="Qingchuan Xu" width="320" height="400" fetchpriority="high">
+        </div>
         <figcaption>Photo by <a href="https://2025.igem.wiki/tsinghua-m/members">Tsinghua-M iGEM</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
       </figure>
     </section>
-    <div class="home-work">
-      <section aria-labelledby="home-publication">
-        <h2 id="home-publication"><a href="./publications.html">Publications</a></h2>
-        <p class="meta">bioRxiv · 2026</p>
+    <section class="home-section" aria-labelledby="home-publication">
+      <h2 id="home-publication"><a href="./publications.html">Publications</a></h2>
+      <article class="home-entry">
+        <p class="meta">bioRxiv · <time datetime="2026">2026</time></p>
         <h3><a href="./publications.html#zinc-preprint">Structure-guided discovery of zinc enzymes and prediction of acetophenone reduction activity</a></h3>
         <p>We combined protein structure mining, activity measurements, and small-sample learning to identify natural enzymes with non-native catalytic activity.</p>
-        <p class="links"><a href="./publications.html#abstract-heading">Abstract</a><a href="./zinc-preprint/manuscript.pdf">Manuscript PDF</a></p>
-      </section>
-      <section aria-labelledby="home-research">
-        <h2 id="home-research"><a href="./research.html">Research</a></h2>
+        <p class="home-entry-links">
+          <a href="./publications.html#abstract-heading">Abstract</a>
+          <a href="./zinc-preprint/manuscript.pdf">Manuscript PDF</a>
+        </p>
+      </article>
+    </section>
+    <section class="home-section" aria-labelledby="home-research">
+      <h2 id="home-research"><a href="./research.html">Research</a></h2>
+      <article class="home-entry">
         <p class="meta">2026 summer research · Chuan He Lab</p>
         <h3><a href="./rna.html">Strategies and Mechanisms of Translation Control through mRNA Modification</a></h3>
         <p>My summer research examined the relationship between RNA chemical modifications and protein output in a fluorescent reporter system.</p>
-        <p class="links"><a href="./rna.html">Working paper overview</a><a href="./research.html#advisors">Research advisors</a></p>
-      </section>
-    </div>
+        <p class="home-entry-links">
+          <a href="./rna.html">Working paper overview</a>
+          <a href="./research.html#advisors">Research advisors</a>
+        </p>
+      </article>
+    </section>
   </main>
   <footer class="site-footer wrap"><span>Qingchuan Xu</span><a href="./">Home</a></footer>
 </body>
