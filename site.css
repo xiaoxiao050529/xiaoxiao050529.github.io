@@ -6,14 +6,15 @@
   --muted:#4c625e;
   --accent:#176351;
   --line:#cbd3c8;
-  --serif:Georgia,"Times New Roman",serif;
-  --sans:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  --sans: "Inter", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --heading: "Inter", "Aptos Display", "Segoe UI", system-ui, sans-serif;
+  --serif: var(--heading);
 }
 * { box-sizing:border-box; }
 html { scroll-behavior:smooth; }
 body { margin:0; background:var(--paper); color:var(--ink); font:1rem/1.65 var(--sans); }
-h1,h2,h3,p,figure { margin:0; }
-h1,h2,h3 { font:400 1.5rem/1.12 var(--serif); }
+h1,h2,h3,h4,p,figure { margin:0; }
+h1,h2,h3,h4 { font:650 1.5rem/1.2 var(--heading); letter-spacing:-.028em; }
 a { color:var(--accent); text-underline-offset:.23em; }
 a:hover { color:var(--ink); }
 a:focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
@@ -24,13 +25,13 @@ img { display:block; width:100%; height:auto; }
 .site-header { border-bottom:1px solid var(--line); }
 .site-header .wrap,.site-footer { display:flex; justify-content:space-between; align-items:center; gap:1rem; }
 .site-header .wrap { min-height:4.5rem; padding-block:.7rem; }
-.brand { flex-shrink:0; color:var(--ink); font:1.24rem var(--serif); text-decoration:none; }
+.brand { flex-shrink:0; color:var(--ink); font:750 1.15rem/1.2 var(--heading); letter-spacing:-.035em; text-decoration:none; }
 nav { display:flex; flex-wrap:wrap; gap:.35rem 1.15rem; }
 nav a { color:var(--muted); font-size:.9rem; text-decoration:none; }
 nav a:hover,nav a[aria-current] { text-decoration:underline; color:var(--accent); }
 .site-footer { border-top:1px solid var(--line); padding-block:1.25rem 2.25rem; color:var(--muted); font-size:.88rem; }
 .hero { display:grid; grid-template-columns:minmax(0,1fr) minmax(13rem,.51fr); align-items:center; gap:clamp(2rem,7vw,6rem); padding-block:clamp(3rem,7vw,6.4rem); }
-.hero h1,.subhead h1 { font-size:clamp(3rem,7.5vw,6.4rem); letter-spacing:-.065em; overflow-wrap:anywhere; }
+.hero h1,.subhead h1 { font-size:clamp(2.65rem,5.4vw,4.75rem); font-weight:740; line-height:1.05; letter-spacing:-.05em; overflow-wrap:anywhere; }
 .affiliation,.meta { color:var(--accent); font-size:.88rem; font-weight:650; }
 .hero h1 { margin:.65rem 0 1rem; }
 .lead { max-width:36rem; color:var(--muted); font-size:clamp(1.08rem,1.8vw,1.25rem); }
@@ -43,7 +44,7 @@ figcaption { color:var(--muted); font-size:.82rem; line-height:1.45; margin-top:
 .directory a { display:flex; align-items:center; min-height:4.25rem; padding:.7rem .1rem; border-bottom:1px solid var(--line); font:1.28rem/1.15 var(--serif); text-decoration:none; }
 .directory a:hover { text-decoration:underline; }
 .subhead { padding:clamp(2.6rem,6vw,5.2rem) 0 clamp(2rem,4vw,3.3rem); }
-.subhead h1 { font-size:clamp(2.8rem,6.8vw,5.6rem); }
+.subhead h1 { font-size:clamp(2.35rem,4.5vw,3.75rem); }
 .subhead p { margin-top:.9rem; }
 .entry { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,.83fr); gap:clamp(1.2rem,4vw,3.4rem); align-items:start; border-top:1px solid var(--line); padding:clamp(1.65rem,4vw,2.75rem) 0; }
 .entry.no-photo { display:block; }
@@ -131,3 +132,7 @@ main .publication-figure img {
   main .publication-feature { grid-template-columns: minmax(0, 1fr); }
 }
 
+/* Keep the subject and group edges visible in both overseas travel galleries. */
+#photo-world-chicago img { object-position: center bottom; }
+#photo-world-boston img { object-position: center 5%; }
+#photo-world-paris img { object-fit: contain; background: #e5ebe2; }
