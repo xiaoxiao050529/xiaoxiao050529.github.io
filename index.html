@@ -152,7 +152,8 @@
       background: var(--surface);
     }
 
-    .honors-grid h3 { font-size: 1.02rem; }
+    .honors-grid h3 { font-size: 1.02rem; font-weight: 750; }
+    .honors-grid strong { font-weight: 750; }
     .honors-grid .honor-detail { margin-top: .38rem; color: var(--accent); font-size: .9rem; font-weight: 650; }
     .resume .section-link { margin-top: .9rem; font-size: .9rem; }
 
@@ -361,12 +362,14 @@
 
       <section class="resume-section" id="publications" aria-labelledby="publications-title">
         <h2 id="publications-title">Publications</h2>
-        <article class="cv-entry cv-feature cv-paper">
+        <article class="cv-entry cv-feature cv-paper" id="zinc">
           <div class="cv-copy">
             <p class="cv-meta">bioRxiv preprint · <time datetime="2026-11-27">November 2026</time></p>
             <h3><a href="./publications.html#zinc-preprint">Structure-guided discovery of zinc enzymes and prediction of acetophenone reduction activity</a></h3>
             <p><strong>Qingchuan Xu</strong>, Yinhuan Zhou, Yilei Han, Zheng Liu, and Diannan Lu.</p>
-            <p>We combined structure-guided mining, activity assays, and small-sample learning to find zinc enzymes that catalyze asymmetric acetophenone reduction. The screen revealed previously unreported activity in six hydrolase scaffolds. With a larger labeled training set, our random forest reached 75% recall on the experimental test set.</p>
+            <p class="cv-meta"><strong>NSFC Student Principal Investigator</strong> · Tsinghua University · Advisor <a href="https://www.chemeng.tsinghua.edu.cn/en/info/1038/1278.htm">Professor Diannan Lu</a> · Co-advisor <a href="https://www.chemeng.tsinghua.edu.cn/en/info/1026/1108.htm">Professor Zheng Liu</a></p>
+            <p>We used asymmetric acetophenone reduction to test whether natural zinc enzymes can catalyze reactions outside their native roles. We mined experimentally determined and predicted structures for the Zn–His₃ coordination motif, grouped 2,660 candidates into 200 structural clusters, and assayed representatives from diverse scaffolds.</p>
+            <p>The screen identified six hydrolase scaffolds with previously unreported activity for this reaction. Expanding the labeled training set raised random-forest recall to 75% on the experimental test set. Feature ablation highlighted pocket and tunnel geometry, local packing and metal coordination, and hydrophobicity as contributors to prediction.</p>
             <p class="cv-meta">Abstract submitted to the 2027 ASBMB Annual Meeting. Submission to <em>Communications Biology</em> prepared.</p>
             <p class="resume-links">
               <a href="https://doi.org/10.64898/2026.11.25.769289">Read on bioRxiv</a>
@@ -381,8 +384,8 @@
         </article>
       </section>
 
-      <section class="resume-section research-summary" id="research" aria-labelledby="research-title">
-        <h2 id="research-title">Research Experience</h2>
+      <section class="resume-section research-summary" id="exchange-research" aria-labelledby="exchange-research-title">
+        <h2 id="exchange-research-title">Exchange Research</h2>
         <article class="cv-entry cv-feature" id="rna">
           <div class="cv-copy">
             <div class="cv-heading-row">
@@ -397,14 +400,10 @@
             <figcaption>mRNA delivery, nucleoside modifications, and innate immune regulation of translation.</figcaption>
           </figure>
         </article>
-        <article class="cv-entry" id="zinc">
-          <div class="cv-heading-row">
-            <h3><a href="./research.html#zinc-enzymes">Structure-Guided Zinc Enzyme Discovery</a></h3>
-            <span class="cv-date">Jul 2025 – Present</span>
-          </div>
-          <p class="cv-meta">Tsinghua University · Student PI · Guided by <a href="https://www.chemeng.tsinghua.edu.cn/en/info/1038/1278.htm">Professor Diannan Lu</a> and co-advisor <a href="https://www.chemeng.tsinghua.edu.cn/en/info/1026/1108.htm">Professor Zheng Liu</a></p>
-          <p>I developed a workflow for discovering zinc enzymes that can catalyze asymmetric acetophenone reduction. I used the Zn–His₃ motif to find structurally diverse candidates, measured their activity, and trained models on small experimental datasets. Feature ablation helped me assess how pocket geometry and the local zinc environment relate to activity. <a href="./publications.html#zinc-preprint">Preprint</a></p>
-        </article>
+      </section>
+
+      <section class="resume-section research-summary" id="research" aria-labelledby="research-title">
+        <h2 id="research-title">Other Research Experience</h2>
         <article class="cv-entry" id="cof">
           <div class="cv-heading-row">
             <h3><a href="./research.html#cof">AI for Molecular Representation</a></h3>
@@ -483,33 +482,48 @@
         <ul class="honors-grid">
           <li>
             <h3><a href="./honors.html#funding">NSFC Undergraduate Research Project</a></h3>
-            <p class="honor-detail">RMB 100,000</p>
-            <p class="cv-meta">Student principal investigator</p>
+            <p class="honor-detail"><strong>Student Principal Investigator</strong></p>
+            <p class="cv-meta">RMB 100,000 in research funding</p>
           </li>
           <li>
             <h3><a href="./honors.html#scholarships">Tsinghua Comprehensive Excellence Scholarship</a></h3>
-            <p class="honor-detail">2024–2026</p>
+            <p class="honor-detail"><strong>2024–2026</strong></p>
             <p class="cv-meta">Highest individual award of RMB 17,000</p>
           </li>
           <li>
             <h3><a href="#igem">iGEM Grand Jamboree</a></h3>
-            <p class="honor-detail">2025 &amp; 2026 Gold Medals</p>
-            <p class="cv-meta">2026 Best Sustainable Development Impact Award</p>
+            <p class="honor-detail"><strong>2025 &amp; 2026 Gold Medals</strong></p>
+            <p class="cv-meta">2026 <strong>Best Sustainable Development Impact Award</strong></p>
           </li>
           <li>
             <h3><a href="./honors.html#scholarships">Top Open Exchange Program</a></h3>
-            <p class="honor-detail">1st in Tanwei College</p>
-            <p class="cv-meta">Outstanding Participant, 2026</p>
+            <p class="honor-detail"><strong>Outstanding Participant</strong></p>
+            <p class="cv-meta">1st in Tanwei College · 2026</p>
           </li>
           <li>
             <h3><a href="./honors.html#funding">Sky Program</a></h3>
-            <p class="honor-detail">RMB 200,000 in team funding</p>
-            <p class="cv-meta">Research team lead</p>
+            <p class="honor-detail"><strong>Research Team Lead</strong></p>
+            <p class="cv-meta">RMB 200,000 in team funding</p>
           </li>
           <li>
             <h3><a href="./honors.html#funding">Tsinghua Undergraduate Research Advancement Program</a></h3>
-            <p class="honor-detail">Category A · RMB 40,000</p>
-            <p class="cv-meta">Outstanding midterm evaluation</p>
+            <p class="honor-detail"><strong>Category A · RMB 40,000</strong></p>
+            <p class="cv-meta"><strong>Outstanding Midterm Evaluation</strong></p>
+          </li>
+          <li>
+            <h3><a href="./honors.html#scholarships">Tsinghua Academic Excellence Scholarship</a></h3>
+            <p class="honor-detail"><strong>2024</strong></p>
+            <p class="cv-meta">Tanwei College academic recognition</p>
+          </li>
+          <li>
+            <h3><a href="./honors.html#awards">40th University Physics Competition</a></h3>
+            <p class="honor-detail"><strong>Second Prize</strong></p>
+            <p class="cv-meta">Non-Physics Group A · 2024</p>
+          </li>
+          <li>
+            <h3><a href="./honors.html#service-honors">Tanwei College Social Practice Gold Award</a></h3>
+            <p class="honor-detail"><strong>Team Captain</strong></p>
+            <p class="cv-meta">Zhishen Qinglv sustainability field study · 2025</p>
           </li>
         </ul>
         <p class="section-link"><a href="./honors.html">Full honors list</a></p>
