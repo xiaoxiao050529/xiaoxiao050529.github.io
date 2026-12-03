@@ -144,12 +144,52 @@
           </section>
           <section class="rna-side" id="working-paper-pdf" aria-labelledby="working-pdf-heading">
             <h2 id="working-pdf-heading">Research Report PDF</h2>
-            <p>The full report is awaiting upload.</p>
+            <p>13 pages · 1.48 MB</p>
+            <p id="report-pdf-status" role="status" hidden>Preparing the PDF…</p>
+            <div id="report-pdf-links" hidden>
+              <p class="rna-pdf-links">
+                <a id="open-report-pdf" class="rna-pdf-button" target="_blank" rel="noopener">Open PDF</a>
+                <a id="download-report-pdf" download="Qingchuan_Xu_Research_Report_UChicago.pdf">Download PDF</a>
+              </p>
+            </div>
+            <noscript><p>Enable JavaScript to open or download the PDF.</p></noscript>
           </section>
         </aside>
       </div>
     </article>
   </main>
   <footer class="site-footer wrap"><span>Qingchuan Xu</span><a href="./">Home</a></footer>
+  <script>
+    (async () => {
+      const status = document.getElementById("report-pdf-status");
+      status.hidden = false;
+
+      try {
+        const paths = ["./rna-report-part-1.txt", "./rna-report-part-2.txt"];
+        const encodedParts = await Promise.all(paths.map(async (path) => {
+          const response = await fetch(path);
+          if (!response.ok) throw new Error("A report file could not be loaded.");
+          return response.text();
+        }));
+        const binary = atob(encodedParts.join("").replace(/\s+/g, ""));
+        const bytes = Uint8Array.from(binary, (character) => character.charCodeAt(0));
+        const digest = await crypto.subtle.digest("SHA-256", bytes);
+        const checksum = Array.from(new Uint8Array(digest), (byte) =>
+          byte.toString(16).padStart(2, "0")
+        ).join("");
+        if (checksum !== "22dab72298b1e0b7dd68f0fdf9a17ddf62a409571f54c7ad267ec62739b4732e") {
+          throw new Error("The downloaded data differs from the original PDF.");
+        }
+
+        const pdfUrl = URL.createObjectURL(new Blob([bytes], { type: "application/pdf" }));
+        document.getElementById("open-report-pdf").href = pdfUrl;
+        document.getElementById("download-report-pdf").href = pdfUrl;
+        document.getElementById("report-pdf-links").hidden = false;
+        status.hidden = true;
+      } catch {
+        status.textContent = "The PDF could not load. Reload this page to try again.";
+      }
+    })();
+  </script>
 </body>
 </html>
