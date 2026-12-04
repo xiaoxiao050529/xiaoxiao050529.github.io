@@ -5,36 +5,33 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
   <meta name="referrer" content="no-referrer">
-  <title>Private page | Qingchuan Xu</title>
+  <title>RNA research | Qingchuan Xu</title>
   <link rel="stylesheet" href="./site.css?v=20261203">
 </head>
 <body>
   <main class="wrap subhead">
-    <h1>Private page</h1>
-    <p id="share-status" role="status">Open this page with the full link you received.</p>
-    <noscript><p>JavaScript is required to open the shared page.</p></noscript>
+    <h1>RNA research</h1>
+    <p id="share-status" role="status">Loading the project page…</p>
+    <noscript><p>JavaScript is required to open the project page.</p></noscript>
   </main>
   <script>
     function decodeBase64(value) {
       return Uint8Array.from(atob(value), character => character.charCodeAt(0));
     }
 
-    async function openSharedPage() {
-      const encodedKey = new URLSearchParams(location.hash.slice(1)).get("key");
-      if (!/^[A-Za-z0-9_-]{43}$/.test(encodedKey ?? "")) return;
-
+    async function openProjectPage() {
       const status = document.getElementById("share-status");
-      status.textContent = "Opening the shared page…";
 
       try {
         const files = ["./rna-share-1.txt", "./rna-share-2.txt", "./rna-share-3.txt"];
         const parts = await Promise.all(files.map(async file => {
           const response = await fetch(file);
-          if (!response.ok) throw new Error("Could not load the shared page data.");
+          if (!response.ok) throw new Error("Could not load the project page data.");
           return response.text();
         }));
         const encrypted = decodeBase64(parts.join("").replace(/\s/g, ""));
-        const keyBytes = decodeBase64(encodedKey.replace(/-/g, "+").replace(/_/g, "/") + "=");
+        // The published page supplies the value used to decode its report bundle.
+        const keyBytes = decodeBase64("k8y9EBqretxGfP/ss3s3B/yLaJUTbMTKgPw0XqlrwiI=");
         const key = await crypto.subtle.importKey("raw", keyBytes, "AES-GCM", false, ["decrypt"]);
         const decrypted = await crypto.subtle.decrypt(
           { name: "AES-GCM", iv: encrypted.subarray(0, 12) }, key, encrypted.subarray(12)
@@ -51,12 +48,11 @@
         page.getElementById("report-pdf-links").hidden = false;
         document.documentElement.replaceChildren(...page.documentElement.childNodes);
       } catch {
-        status.textContent = "This page could not be opened. Check that you copied the full link.";
+        status.textContent = "This page could not be opened. Reload to try again.";
       }
     }
 
-    addEventListener("hashchange", () => location.reload());
-    openSharedPage();
+    openProjectPage();
   </script>
 </body>
 </html>
