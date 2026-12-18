@@ -11,10 +11,11 @@
   --serif: var(--heading);
 }
 * { box-sizing:border-box; }
-html { scroll-behavior:smooth; }
+html { scroll-behavior:smooth; scroll-padding-top:5.25rem; }
 body { margin:0; background:var(--paper); color:var(--ink); font:1rem/1.65 var(--sans); }
 h1,h2,h3,h4,p,figure { margin:0; }
-h1,h2,h3,h4 { font:650 1.5rem/1.2 var(--heading); letter-spacing:-.028em; }
+h1,h2,h3,h4 { font:650 1.5rem/1.2 var(--heading); letter-spacing:-.028em; text-wrap:balance; }
+main p, figcaption { text-wrap:pretty; }
 a { color:var(--accent); text-underline-offset:.23em; }
 a:hover { color:var(--ink); }
 a:focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
@@ -23,6 +24,9 @@ img { display:block; width:100%; height:auto; }
 .skip { position:absolute; top:-8rem; left:1rem; padding:.5rem 1rem; background:var(--surface); z-index:2; }
 .skip:focus { top:1rem; }
 .site-header { border-bottom:1px solid var(--line); }
+@media (min-width:45.01rem) {
+  .site-header { position:sticky; top:0; z-index:20; background:var(--paper); background:color-mix(in srgb, var(--paper) 88%, transparent); -webkit-backdrop-filter:saturate(1.3) blur(10px); backdrop-filter:saturate(1.3) blur(10px); }
+}
 .site-header .wrap,.site-footer { display:flex; justify-content:space-between; align-items:center; gap:1rem; }
 .site-header .wrap { min-height:4.5rem; padding-block:.7rem; }
 .brand { flex-shrink:0; color:var(--ink); font:750 1.15rem/1.2 var(--heading); letter-spacing:-.035em; text-decoration:none; }
@@ -131,6 +135,16 @@ main .publication-figure img {
 @media (max-width: 46rem) {
   main .publication-feature { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* Homepage jump links: a compact row of section pills under the intro. */
+.page-toc { display:flex; flex-wrap:wrap; align-items:center; gap:.4rem .5rem; padding-bottom:clamp(1.5rem,4vw,2.4rem); }
+.page-toc::before { content:"Jump to"; margin-right:.25rem; color:var(--muted); font-size:.76rem; font-weight:700; letter-spacing:.07em; text-transform:uppercase; }
+.page-toc a { padding:.3rem .72rem; border:1px solid var(--line); border-radius:999px; background:var(--surface); color:var(--muted); font-size:.84rem; line-height:1.3; text-decoration:none; transition:color .15s ease, border-color .15s ease, background-color .15s ease; }
+.page-toc a:hover, .page-toc a:focus-visible { color:var(--accent); border-color:var(--accent); background:#fff; }
+.page-links { display:flex; flex-wrap:wrap; gap:.35rem 1.1rem; margin-top:1.3rem; font-size:.94rem; }
+.site-footer a, nav a { transition:color .15s ease; }
+@media (prefers-reduced-motion:reduce) { .page-toc a, .site-footer a, nav a { transition:none; } }
+@media print { .page-toc { display:none; } }
 
 /* Keep the subject and group edges visible in both overseas travel galleries. */
 #photo-world-chicago img { object-position: center bottom; }
