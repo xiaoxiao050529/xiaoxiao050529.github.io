@@ -136,15 +136,9 @@ main .publication-figure img {
   main .publication-feature { grid-template-columns: minmax(0, 1fr); }
 }
 
-/* Homepage jump links: a compact row of section pills under the intro. */
-.page-toc { display:flex; flex-wrap:wrap; align-items:center; gap:.4rem .5rem; padding-bottom:clamp(1.5rem,4vw,2.4rem); }
-.page-toc::before { content:"Jump to"; margin-right:.25rem; color:var(--muted); font-size:.76rem; font-weight:700; letter-spacing:.07em; text-transform:uppercase; }
-.page-toc a { padding:.3rem .72rem; border:1px solid var(--line); border-radius:999px; background:var(--surface); color:var(--muted); font-size:.84rem; line-height:1.3; text-decoration:none; transition:color .15s ease, border-color .15s ease, background-color .15s ease; }
-.page-toc a:hover, .page-toc a:focus-visible { color:var(--accent); border-color:var(--accent); background:#fff; }
 .page-links { display:flex; flex-wrap:wrap; gap:.35rem 1.1rem; margin-top:1.3rem; font-size:.94rem; }
 .site-footer a, nav a { transition:color .15s ease; }
-@media (prefers-reduced-motion:reduce) { .page-toc a, .site-footer a, nav a { transition:none; } }
-@media print { .page-toc { display:none; } }
+@media (prefers-reduced-motion:reduce) { .site-footer a, nav a { transition:none; } }
 
 /* Keep the subject and group edges visible in both overseas travel galleries. */
 #photo-world-chicago img { object-position: center bottom; }
